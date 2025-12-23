@@ -1,0 +1,25 @@
+<header>
+  <h1>{{title}}</h1>
+  <nav>
+    <a routerLink="/home" 
+       routerLinkActive="active" 
+       class="nav-link"
+       [routerLinkActiveOptions]="{exact: true}">
+      Home
+    </a>
+    <a routerLink="/about" 
+       routerLinkActive="active" 
+       class="nav-link">
+      About
+    </a>
+    <a routerLink="/contact" 
+       routerLinkActive="active" 
+       class="nav-link">
+      Contact
+    </a>
+  </nav>
+</header>
+
+<main>
+  <router-outlet></router-outlet>
+</main>
